@@ -1,6 +1,6 @@
 /* Car rental demo styles - carstyles.css */
 :root{
-  --container: 1100px;
+  --container: 1400px;
   --accent:#2b8cff;
   --muted:#6b7280;
   --bg:#f7fbff;
@@ -17,13 +17,14 @@ body{
      'Segoe UI', Roboto, 'Helvetica Neue', Arial;
   margin:0;
   color:var(--dark);
+  padding:0;
   background:linear-gradient(180deg,var(--bg) 0%, #fff 30%)
 }
 
 .container
 {max-width:var(--container);
 margin:0 auto;
-padding:0 20px
+padding:0 15px
 }
 .site-header
 {
@@ -171,7 +172,7 @@ padding:0 20px
     max-width:240px
 }
 .step .icon{
-    font-size:28px;
+    font-size:24px;
     background:#e9f6ff;
     color:var(--accent);
     width:64px;
@@ -181,9 +182,102 @@ padding:0 20px
     justify-content:center;
     border-radius:12px;
     margin:0 auto 10px
-
-
 }
+
+/* Why Choose Us Section */
+.why-choose-us {
+    padding: 60px 0;
+    background: linear-gradient(180deg, #fff 0%, #f8fbff 100%);
+}
+
+.brands-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 80px;
+    flex-wrap: wrap;
+}
+
+.brands-logos img {
+    height: 60px;
+    width: auto;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+    object-fit: contain;
+}
+
+.brands-logos img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.why-content {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.why-image {
+    flex: 1;
+}
+
+.why-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.why-text {
+    flex: 1;
+}
+
+.why-text h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 12px 0 40px;
+    max-width: 400px;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.feature {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    background: #e3f2fd;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+    color: var(--accent);
+}
+
+.feature-content h4 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.feature-content p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.5;
+    font-size: 14px;
+}
+
 .deals{
     
     padding:40px 0
@@ -223,83 +317,363 @@ padding:0 20px
     text-align:center;
     margin-top:18px
 }
-.testimonials{
-    padding:60px 0;
-    background:linear-gradient(180deg,#fff 0,#f4fbff 100%)
+/* Testimonials Section - Static Design */
+.testimonials {
+    padding: 80px 0;
+    background: #f8fafb;
 }
-.testimonial-cards{
-    display:flex;
-    gap:24px;
-    overflow-x:auto
+
+.testimonials-header {
+    text-align: center;
+    margin-bottom: 60px;
 }
-.testimonial{
-    background:var(--card);
-    padding:24px;
-    border-radius:16px;
-    box-shadow:var(--shadow);
-    display:flex;
-    gap:20px;
-    align-items:flex-start;
-    min-width:400px;
-    flex-shrink:0
+
+.testimonials-header .kicker {
+    display: inline-block;
+    background: #e9f2ff;
+    color: var(--accent);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
 }
-.testimonial .photo{
-    flex-shrink:0
+
+.testimonials-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0;
+    line-height: 1.2;
 }
-.testimonial .photo img{
-    width:100px;
-    height:100px;
-    border-radius:12px;
-    object-fit:cover
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
-.testimonial .quote{
-    flex:1
+
+.testimonial-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #f0f2f5;
 }
-.testimonial .rating{
-    display:flex;
-    align-items:center;
-    gap:8px;
-    margin-bottom:12px
+
+.testimonial-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
-.testimonial .stars{
-    color:#fbbf24;
-    font-size:14px
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
 }
-.testimonial .score{
-    font-weight:700;
-    font-size:18px;
-    color:var(--dark)
+
+.stars {
+    color: #fbbf24;
+    font-size: 16px;
+    line-height: 1;
 }
-.testimonial .quote p{
-    margin:0 0 16px;
-    color:var(--muted);
-    line-height:1.6
+
+.rating-text {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--dark);
 }
-.testimonial .author{
-    display:flex;
-    flex-direction:column;
-    gap:4px
+
+.testimonial-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--muted);
+    margin: 0 0 24px 0;
+    flex-grow: 1;
 }
-.testimonial .author strong{
-    color:var(--dark);
-    font-weight:600
+
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: auto;
 }
-.testimonial .author small{
-    color:var(--muted);
-    font-size:13px
+
+.author-photo {
+    flex-shrink: 0;
 }
-.download{
-    padding:60px 0}
-.download-inner{
-    display:flex;
-    align-items:center;
-    gap:30px}
-.phone-mock img{
-    width:100%;
-    margin-left:70%;
-    max-width:320px;
-    padding-bottom:0;
-    margin-bottom:0;
+
+.author-photo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f0f2f5;
+}
+
+.author-details {
+    flex: 1;
+}
+
+.author-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark);
+    margin: 0 0 4px 0;
+}
+
+.author-location {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* Responsive Design for Testimonials */
+@media (max-width: 1024px) {
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .testimonials-header h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials {
+        padding: 60px 0;
+    }
+    
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .testimonials-header {
+        margin-bottom: 40px;
+    }
+    
+    .testimonials-header h2 {
+        font-size: 28px;
+    }
+    
+    .testimonial-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .testimonial-card {
+        padding: 20px;
+    }
+    
+    .author-info {
+        gap: 12px;
+    }
+    
+    .author-photo img {
+        width: 50px;
+        height: 50px;
+    }
+}
+/* Download Section */
+.download {
+    padding: 80px 0 0 0;
+    background: linear-gradient(135deg, #e8f4ff 0%, #f0f8ff 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.download::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -20%;
+    width: 140%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(43, 140, 255, 0.1) 0%, transparent 70%);
+    z-index: 1;
+}
+
+.download .container {
+    position: relative;
+    z-index: 2;
+}
+
+.download-inner {
+    display: flex;
+    align-items: flex-end;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.download-content {
+    flex: 1;
+    max-width: 500px;
+    padding-bottom: 80px;
+}
+
+.download-content .kicker {
+    display: inline-block;
+    background: #e9f2ff;
+    color: var(--accent);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.download-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 16px 0;
+    line-height: 1.2;
+}
+
+.download-content h2 .accent {
+    color: var(--accent);
+}
+
+.download-content p {
+    font-size: 18px;
+    color: var(--muted);
+    margin: 0 0 32px 0;
+    line-height: 1.6;
+}
+
+.app-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.store-badge {
+    display: block;
+    background: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    min-width: 140px;
+}
+
+.store-badge:hover {
+    background: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.badge-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.badge-text-small {
+    font-size: 10px;
+    color: #fff;
+    margin-bottom: 2px;
+    opacity: 0.8;
+}
+
+.badge-text-large {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1;
+}
+
+.phone-mock {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    align-self: flex-end;
+}
+
+.phone-mock img {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+    display: block;
+    margin: 0 auto;
+}
+
+/* Responsive Design for Download Section */
+@media (max-width: 1024px) {
+    .download-inner {
+        gap: 40px;
+    }
+    
+    .download-content h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .download {
+        padding: 60px 0 0 0;
+    }
+    
+    .download-inner {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .download-content {
+        max-width: none;
+        padding-bottom: 40px;
+    }
+    
+    .download-content h2 {
+        font-size: 32px;
+    }
+    
+    .phone-mock {
+        align-self: center;
+    }
+    
+    .phone-mock img {
+        max-width: 280px;
+    }
+    
+    .app-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .download-content h2 {
+        font-size: 28px;
+    }
+    
+    .download-content p {
+        font-size: 16px;
+    }
+    
+    .app-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .store-badge img {
+        height: 50px;
+    }
 }
 
 .site-footer{background:#0f2330;
@@ -335,8 +709,12 @@ padding:0 20px
   .testimonial-cards{flex-direction:column;overflow-x:visible}
   .testimonial{min-width:auto}
   .download-inner{flex-direction:column}
+  .why-content{flex-direction:column;gap:40px}
+  .brands-logos{gap:24px}
 }
+
 @media (max-width:640px){
+    
   .cards{grid-template-columns:1fr}
   .header-inner{flex-direction:column;gap:12px}
   .main-nav{display:none}
@@ -344,4 +722,7 @@ padding:0 20px
   .search-card{flex-direction:column;transform:none}
   .testimonial{flex-direction:column;text-align:center}
   .testimonial .photo{align-self:center}
+  .why-text h2{font-size:24px}
+  .brands-logos{gap:16px}
+  .brands-logos img{height:50px}
 }
